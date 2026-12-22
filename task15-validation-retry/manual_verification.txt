@@ -1,0 +1,34 @@
+# TASK 15 – VALIDATION AND RETRY
+
+## 1. Pydantic Model
+
+Created a ResumeData model with the following constraints:
+
+- Years of experience must be between 0 and 50.
+- Skills must contain at least one item.
+- Other fields use the required data types.
+
+## 2. Validation Test
+
+Used model_validate_json() to validate the JSON output.
+
+### Attempt 1
+- Years of experience: 55
+- Result: Validation error.
+- Reason: Experience cannot exceed 50.
+
+### Attempt 2
+- Years of experience: 5
+- Result: Validation successful.
+
+## 3. Empty Resume Test
+
+The empty resume was detected and skipped because it contained no information.
+
+## 4. Token Usage
+
+The real API request failed because API credits were unavailable. Therefore, no actual token usage was recorded.
+
+## 5. Conclusion
+
+The local Pydantic validation test successfully demonstrated validation errors and correction using a simulated second response. Real LLM retry testing remains pending because of the API credit limitation.

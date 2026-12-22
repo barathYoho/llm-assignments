@@ -1,0 +1,29 @@
+{
+    "messy_resume.txt": {
+        "status": "failure",
+        "message": "API request failed. Check API credits and connection.",
+        "attempts": [
+            {
+                "attempt": 1,
+                "status": "API error",
+                "error": "Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "total_tokens": 0
+            }
+        ]
+    },
+    "empty_resume.txt": {
+        "status": "failure",
+        "message": "Resume is empty. No information available.",
+        "attempts": [
+            {
+                "attempt": 0,
+                "status": "skipped",
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "total_tokens": 0
+            }
+        ]
+    }
+}
