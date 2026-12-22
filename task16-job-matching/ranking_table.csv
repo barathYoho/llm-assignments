@@ -1,0 +1,17 @@
+job,rank,candidate_name,resume,score,run1_score,run2_score,consistent,matched_skills,missing_skills,reasoning
+Python Developer,1,John Smith,resume_01.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,2,Priya Sharma,resume_02.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,3,John Smith,resume_03.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,4,Priya Sharma,resume_04.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,5,John Smith,resume_05.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,6,Priya Sharma,resume_06.txt,40,40,40,True,"Python, SQL","Problem Solving, Software Development, Automation",The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Python Developer,7,Michael John,resume_08.pdf,20,20,20,True,Python,"SQL, Problem Solving, Software Development, Automation",The candidate matches 1 out of 5 required skills. 4 required skills are missing.
+Python Developer,8,David Williams,resume_07.pdf,0,0,0,True,,"Python, SQL, Problem Solving, Software Development, Automation",The candidate matches 0 out of 5 required skills. 5 required skills are missing.
+Data Analyst,1,Priya Sharma,resume_02.txt,86,86,86,True,"Python, SQL, Excel, Power BI, Statistics, Data Analysis",Dashboard Development,The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Data Analyst,2,Priya Sharma,resume_04.txt,86,86,86,True,"Python, SQL, Excel, Power BI, Statistics, Data Analysis",Dashboard Development,The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Data Analyst,3,Priya Sharma,resume_06.txt,86,86,86,True,"Python, SQL, Excel, Power BI, Statistics, Data Analysis",Dashboard Development,The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Data Analyst,4,John Smith,resume_01.txt,29,29,29,True,"Python, SQL","Excel, Power BI, Statistics, Data Analysis, Dashboard Development",The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Data Analyst,5,John Smith,resume_03.txt,29,29,29,True,"Python, SQL","Excel, Power BI, Statistics, Data Analysis, Dashboard Development",The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Data Analyst,6,John Smith,resume_05.txt,29,29,29,True,"Python, SQL","Excel, Power BI, Statistics, Data Analysis, Dashboard Development",The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Data Analyst,7,Michael John,resume_08.pdf,14,14,14,True,Python,"SQL, Excel, Power BI, Statistics, Data Analysis, Dashboard Development",The candidate matches 1 out of 7 required skills. 6 required skills are missing.
+Data Analyst,8,David Williams,resume_07.pdf,0,0,0,True,,"Python, SQL, Excel, Power BI, Statistics, Data Analysis, Dashboard Development",The candidate matches 0 out of 7 required skills. 7 required skills are missing.

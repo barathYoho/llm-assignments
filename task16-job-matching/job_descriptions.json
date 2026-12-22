@@ -1,0 +1,26 @@
+{
+    "Python Developer": {
+        "title": "Python Developer",
+        "description": "We are looking for a Python Developer with knowledge of Python programming, SQL, problem solving, software development and automation. Knowledge of HTML, CSS, databases and application development is preferred.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Problem Solving",
+            "Software Development",
+            "Automation"
+        ]
+    },
+    "Data Analyst": {
+        "title": "Data Analyst",
+        "description": "We are looking for a Data Analyst with skills in Python, SQL, Excel, Power BI, statistics, data analysis and dashboard development.",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Statistics",
+            "Data Analysis",
+            "Dashboard Development"
+        ]
+    }
+}
