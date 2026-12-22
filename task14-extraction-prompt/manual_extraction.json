@@ -1,0 +1,183 @@
+
+{
+    "resume_01.txt": {
+        "candidate_name": "John Smith",
+        "skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "HTML",
+            "CSS"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Computer Science, ABC College, 2024"
+        ],
+        "strengths": [
+            "Knowledge of Python and Java",
+            "Developed a student management system using Python and MySQL"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_02.txt": {
+        "candidate_name": "Priya Sharma",
+        "skills": [
+            "Python",
+            "Excel",
+            "SQL",
+            "Power BI",
+            "Statistics"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Information Technology, XYZ College, 2023"
+        ],
+        "strengths": [
+            "Interested in data analysis",
+            "Created a sales dashboard using Power BI"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_03.txt": {
+        "candidate_name": "John Smith",
+        "skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "HTML",
+            "CSS"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Computer Science, ABC College, 2024"
+        ],
+        "strengths": [
+            "Knowledge of Python and Java",
+            "Developed a student management system using Python and MySQL"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_04.txt": {
+        "candidate_name": "Priya Sharma",
+        "skills": [
+            "Python",
+            "Excel",
+            "SQL",
+            "Power BI",
+            "Statistics"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Information Technology, XYZ College, 2023"
+        ],
+        "strengths": [
+            "Interested in data analysis",
+            "Created a sales dashboard using Power BI"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_05.txt": {
+        "candidate_name": "John Smith",
+        "skills": [
+            "Python",
+            "Java",
+            "SQL",
+            "HTML",
+            "CSS"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Computer Science, ABC College, 2024"
+        ],
+        "strengths": [
+            "Knowledge of Python and Java",
+            "Developed a student management system using Python and MySQL"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_06.txt": {
+        "candidate_name": "Priya Sharma",
+        "skills": [
+            "Python",
+            "Excel",
+            "SQL",
+            "Power BI",
+            "Statistics"
+        ],
+        "years_of_experience": null,
+        "education": [
+            "Bachelor of Information Technology, XYZ College, 2023"
+        ],
+        "strengths": [
+            "Interested in data analysis",
+            "Created a sales dashboard using Power BI"
+        ],
+        "gaps": [
+            "Years of professional experience not mentioned"
+        ]
+    },
+
+    "resume_07.pdf": {
+        "candidate_name": "David Williams",
+        "skills": [
+            "SEO",
+            "Social Media Marketing",
+            "Google Analytics",
+            "Content Creation",
+            "Email Marketing"
+        ],
+        "years_of_experience": 1,
+        "education": [
+            "Bachelor of Business Administration, 2023"
+        ],
+        "strengths": [
+            "One year of experience in digital marketing",
+            "Managed a social media marketing campaign for a fictional retail business",
+            "Knowledge of online marketing and brand development"
+        ],
+        "gaps": [
+            "Educational institution not mentioned",
+            "Company name for work experience not mentioned"
+        ]
+    },
+
+    "resume_08.pdf": {
+        "candidate_name": "Michael John",
+        "skills": [
+            "AWS",
+            "Azure",
+            "Linux",
+            "Docker",
+            "Python",
+            "Networking"
+        ],
+        "years_of_experience": 2,
+        "education": [
+            "Bachelor of Computer Science, 2022"
+        ],
+        "strengths": [
+            "Two years of experience in IT support",
+            "Created a cloud-based application deployment project using AWS services",
+            "Knowledge of cloud infrastructure and application deployment"
+        ],
+        "gaps": [
+            "Educational institution not mentioned",
+            "Company name for work experience not mentioned"
+        ]
+    }
+}

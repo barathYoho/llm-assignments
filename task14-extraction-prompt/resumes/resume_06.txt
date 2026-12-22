@@ -1,0 +1,16 @@
+PRIYA SHARMA
+Data Analyst
+
+Email: priya@example.com
+
+SUMMARY
+Interested in data analysis and working with datasets.
+
+EDUCATION
+Bachelor of Information Technology, XYZ College, 2023.
+
+SKILLS
+Python, Excel, SQL, Power BI, Statistics.
+
+PROJECTS
+Created a sales dashboard using Power BI.

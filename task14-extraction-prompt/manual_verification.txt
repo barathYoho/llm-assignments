@@ -1,0 +1,58 @@
+
+TASK 14 - MANUAL VERIFICATION
+========================================
+
+Prompt Version: 1.0
+
+Verification Method:
+Compared the extracted JSON information with the
+original resume contents provided.
+
+RESUME 01 - JOHN SMITH
+----------------------------------------
+Candidate name: Correct
+Skills: Correct
+Education: Correct
+Years of experience: Correct (not mentioned)
+Strengths: Correct
+Gaps: Correct
+
+Errors found: 0
+
+RESUME 02 - PRIYA SHARMA
+----------------------------------------
+Candidate name: Correct
+Skills: Correct
+Education: Correct
+Years of experience: Correct (not mentioned)
+Strengths: Correct
+Gaps: Correct
+
+Errors found: 0
+
+RESUME 07 - DAVID WILLIAMS
+----------------------------------------
+Candidate name: Correct
+Skills: Correct
+Education: Correct
+Years of experience: Correct (1 year)
+Strengths: Correct
+Gaps: Correct
+
+Errors found: 0
+
+========================================
+VERIFICATION SUMMARY
+========================================
+
+Total resumes manually verified: 3
+Total extraction errors: 0
+
+Note:
+The remaining resumes were recorded using the
+user's confirmation of matching resume contents.
+They were not independently verified.
+
+API Status:
+API extraction was blocked because no API credits
+were available. Manual extraction was used instead.
