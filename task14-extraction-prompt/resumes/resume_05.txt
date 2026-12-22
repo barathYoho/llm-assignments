@@ -1,0 +1,16 @@
+JOHN SMITH
+Software Developer
+
+Email: john@example.com
+
+SUMMARY
+Motivated software developer with knowledge of Python and Java.
+
+EDUCATION
+Bachelor of Computer Science, ABC College, 2024.
+
+SKILLS
+Python, Java, SQL, HTML, CSS.
+
+PROJECTS
+Developed a student management system using Python and MySQL.
