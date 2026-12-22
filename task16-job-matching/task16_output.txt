@@ -1,0 +1,158 @@
+TASK 16 - JOB DESCRIPTION MATCHING
+==================================================
+Method: Local deterministic skill matching
+API status: Not used - no API credits
+
+
+JOB: Python Developer
+--------------------------------------------------
+
+Rank 1: John Smith
+Resume: resume_01.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 2: Priya Sharma
+Resume: resume_02.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 3: John Smith
+Resume: resume_03.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 4: Priya Sharma
+Resume: resume_04.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 5: John Smith
+Resume: resume_05.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 6: Priya Sharma
+Resume: resume_06.txt
+Score: 40/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 2 out of 5 required skills. 3 required skills are missing.
+Run 1: 40 | Run 2: 40 | Consistent: True
+----------------------------------------
+
+Rank 7: Michael John
+Resume: resume_08.pdf
+Score: 20/100
+Matched skills: ['Python']
+Missing skills: ['SQL', 'Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 1 out of 5 required skills. 4 required skills are missing.
+Run 1: 20 | Run 2: 20 | Consistent: True
+----------------------------------------
+
+Rank 8: David Williams
+Resume: resume_07.pdf
+Score: 0/100
+Matched skills: []
+Missing skills: ['Python', 'SQL', 'Problem Solving', 'Software Development', 'Automation']
+Reasoning: The candidate matches 0 out of 5 required skills. 5 required skills are missing.
+Run 1: 0 | Run 2: 0 | Consistent: True
+----------------------------------------
+
+JOB: Data Analyst
+--------------------------------------------------
+
+Rank 1: Priya Sharma
+Resume: resume_02.txt
+Score: 86/100
+Matched skills: ['Python', 'SQL', 'Excel', 'Power BI', 'Statistics', 'Data Analysis']
+Missing skills: ['Dashboard Development']
+Reasoning: The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Run 1: 86 | Run 2: 86 | Consistent: True
+----------------------------------------
+
+Rank 2: Priya Sharma
+Resume: resume_04.txt
+Score: 86/100
+Matched skills: ['Python', 'SQL', 'Excel', 'Power BI', 'Statistics', 'Data Analysis']
+Missing skills: ['Dashboard Development']
+Reasoning: The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Run 1: 86 | Run 2: 86 | Consistent: True
+----------------------------------------
+
+Rank 3: Priya Sharma
+Resume: resume_06.txt
+Score: 86/100
+Matched skills: ['Python', 'SQL', 'Excel', 'Power BI', 'Statistics', 'Data Analysis']
+Missing skills: ['Dashboard Development']
+Reasoning: The candidate matches 6 out of 7 required skills. 1 required skills are missing.
+Run 1: 86 | Run 2: 86 | Consistent: True
+----------------------------------------
+
+Rank 4: John Smith
+Resume: resume_01.txt
+Score: 29/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Excel', 'Power BI', 'Statistics', 'Data Analysis', 'Dashboard Development']
+Reasoning: The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Run 1: 29 | Run 2: 29 | Consistent: True
+----------------------------------------
+
+Rank 5: John Smith
+Resume: resume_03.txt
+Score: 29/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Excel', 'Power BI', 'Statistics', 'Data Analysis', 'Dashboard Development']
+Reasoning: The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Run 1: 29 | Run 2: 29 | Consistent: True
+----------------------------------------
+
+Rank 6: John Smith
+Resume: resume_05.txt
+Score: 29/100
+Matched skills: ['Python', 'SQL']
+Missing skills: ['Excel', 'Power BI', 'Statistics', 'Data Analysis', 'Dashboard Development']
+Reasoning: The candidate matches 2 out of 7 required skills. 5 required skills are missing.
+Run 1: 29 | Run 2: 29 | Consistent: True
+----------------------------------------
+
+Rank 7: Michael John
+Resume: resume_08.pdf
+Score: 14/100
+Matched skills: ['Python']
+Missing skills: ['SQL', 'Excel', 'Power BI', 'Statistics', 'Data Analysis', 'Dashboard Development']
+Reasoning: The candidate matches 1 out of 7 required skills. 6 required skills are missing.
+Run 1: 14 | Run 2: 14 | Consistent: True
+----------------------------------------
+
+Rank 8: David Williams
+Resume: resume_07.pdf
+Score: 0/100
+Matched skills: []
+Missing skills: ['Python', 'SQL', 'Excel', 'Power BI', 'Statistics', 'Data Analysis', 'Dashboard Development']
+Reasoning: The candidate matches 0 out of 7 required skills. 7 required skills are missing.
+Run 1: 0 | Run 2: 0 | Consistent: True
+----------------------------------------
+
+Consistency summary
+Consistent pairs: 16/16

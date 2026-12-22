@@ -1,0 +1,4 @@
+1. Automated resume scoring may be unfair if the system misses skills described using different words.
+2. Candidates with different backgrounds or writing styles may receive lower scores unfairly.
+3. The system may also give incorrect rankings because resume information can be incomplete.
+4. A human recruiter should review the original resume, verify the skills and experience, and make the final hiring decision.
