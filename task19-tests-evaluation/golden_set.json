@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "resume": "John has experience in Python, Structured Query Language, Django and Amazon Web Services.",
+    "expected_skills": ["Python", "SQL", "Django", "AWS"]
+  },
+  {
+    "id": 2,
+    "resume": "Mary works with Java, containerization technology and version control using Git.",
+    "expected_skills": ["Java", "Docker", "Git"]
+  },
+  {
+    "id": 3,
+    "resume": "David has ML, Python programming and DL experience.",
+    "expected_skills": ["Machine Learning", "Python", "Deep Learning"]
+  },
+  {
+    "id": 4,
+    "resume": "Sarah develops web APIs using FastAPI and Python. She also works with relational database queries.",
+    "expected_skills": ["FastAPI", "Python", "SQL"]
+  },
+  {
+    "id": 5,
+    "resume": "Alex has experience in spreadsheet analysis, interpersonal communication and Java.",
+    "expected_skills": ["Excel", "Communication", "Java"]
+  },
+  {
+    "id": 6,
+    "resume": "Peter uses the Django framework, AWS cloud services, Docker containers and Python.",
+    "expected_skills": ["Django", "AWS", "Docker", "Python"]
+  },
+  {
+    "id": 7,
+    "resume": "Emma knows database querying, Git version control, ML techniques and spreadsheet tools.",
+    "expected_skills": ["SQL", "Git", "Machine Learning", "Excel"]
+  },
+  {
+    "id": 8,
+    "resume": "Robert is skilled in Java, FastAPI and neural network model development using DL.",
+    "expected_skills": ["Java", "FastAPI", "Deep Learning"]
+  }
+]
