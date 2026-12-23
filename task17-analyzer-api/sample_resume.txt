@@ -1,0 +1,6 @@
+Name: David
+
+Skills: Python, Java, SQL, Machine Learning,
+Deep Learning, FastAPI, AWS, Pandas.
+
+Experience: 3 years in software development.
